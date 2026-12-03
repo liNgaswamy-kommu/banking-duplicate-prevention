@@ -1,6 +1,6 @@
-package com.banking.banking_duplicate_prevention.entity;
+package com.banking.entity;
 
-import com.banking.banking_duplicate_prevention.enums.TransferStatus;
+import com.banking.enums.TransferStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

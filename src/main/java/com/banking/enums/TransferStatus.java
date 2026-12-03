@@ -1,4 +1,4 @@
-package com.banking.banking_duplicate_prevention.enums;
+package com.banking.enums;
 
 public enum TransferStatus {
     INITIATED,

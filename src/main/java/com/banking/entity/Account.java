@@ -1,4 +1,4 @@
-package com.banking.banking_duplicate_prevention.entity;
+package com.banking.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

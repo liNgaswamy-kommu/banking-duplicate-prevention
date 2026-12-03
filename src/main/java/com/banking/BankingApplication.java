@@ -1,13 +1,13 @@
-package com.banking.banking_duplicate_prevention;
+package com.banking;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BankingDuplicatePreventionApplication {
+public class BankingApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(BankingDuplicatePreventionApplication.class, args);
+		SpringApplication.run(BankingApplication.class, args);
 		System.err.println("*** Welcome to Duplicate-Prevention Application ***");
 	}
 
